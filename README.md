@@ -1,5 +1,7 @@
 # pyKOVnet
 
+> **Moved.** This client now lives in [haOuderportaal](https://github.com/sir-Unknown/haOuderportaal), in `custom_components/ouderportalen/clients/kovnet/`, together with the other portal clients and the Home Assistant integration. Its history moved along; this repository is archived.
+
 Async Python client for the unofficial JSON API of the KOVnet Ouderapp
 (`https://app.kovnet.nl/api/v2/`), the parent app of the
 [KOVnet](https://kovnet.nl) childcare software. Read-only.
